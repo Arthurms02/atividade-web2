@@ -1,128 +1,149 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Template Tailwind</title>
 
-    <!-- Importação do Tailwind via CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="css/styles.css" />
-    <!-- CSS Personalizado -->
-  </head>
-  <body class="bg-gray-100 text-gray-900">
-    <!-- Navbar -->
-    <nav class="bg-gray-800 text-white p-4">
-      <div class="container mx-auto flex justify-between">
-        <a class="text-xl font-bold" href="#">Meu Site</a>
-        <div class="space-x-4">
-          <a class="hover:underline" href="#">Início</a>
-          <a class="hover:underline" href="#">Sobre</a>
-          <a class="hover:underline" href="#">Contato</a>
-        </div>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Template Tailwind</title>
+
+  <!-- Importação do Tailwind via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/styles.css" />
+  <!-- CSS Personalizado -->
+</head>
+
+<body class="bg-gradient-to-l from-orange-200 to-yellow-500 h-full">
+  <!-- Navbar -->
+  <header class="bg-transparent text-white p-4 border-b border-gray-300">
+    <nav class="flex flex-wrap gap-2 justify-between items-center px-5">
+      <div class="flex justify-center">
+        <img src="img/logo-nova.svg" alt="Logo da marca" class="h-16">
+      </div>
+      <div class="flex flex-wrap items-center gap-2">
+        <input type="text" placeholder="Busque seu modelo favorito.." class="px-10 py-2 rounded-full bg-white text-gray-800 focus:outline-none focus:ring-2 focus:ring-yellow-100">
+        <button class="ml-2 px-4 py-2 bg-yellow-600 hover:bg-yellow-700 text-white rounded-full">Pesquisar</button>
+      </div>
+      <div class="flex flex-wrap items-center gap-5 text-lg text-orange-950 font-bold">
+        <a href="#" class="hover:underline">Início</a>
+        <a href="#" class="hover:underline">Produtos</a>
+        <a href="#" class="hover:underline">Sobre Nós</a>
+        <a href="#" class="hover:underline">Contato</a>
       </div>
     </nav>
+  </header>
 
-    <!-- Container principal -->
-    <div class="container mx-auto mt-4 p-4">
-      <!-- Grid System (Comparável ao Bootstrap) -->
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-        <div class="bg-blue-500 text-white p-4">Coluna 1</div>
-        <div class="bg-gray-600 text-white p-4">Coluna 2</div>
-        <div class="bg-green-500 text-white p-4">Coluna 3</div>
-      </div>
 
-      <!-- Alertas (Comparável ao Bootstrap) -->
-      <div class="mt-4">
-        <div class="bg-yellow-300 text-yellow-900 p-3 rounded">
-          Este é um alerta amarelo!
-        </div>
-        <div class="bg-red-500 text-white p-3 rounded mt-2">
-          Este é um alerta vermelho!
-        </div>
-      </div>
+  <!-- Container principal -->
+  <main class="container-fluid min-h-screen mx-auto bg-orange-800/30">
+    <div class="flex flex-wrap justify-between w-full min-h-full">
+      <div class="bg-[url(img/fundo-cores.svg)] p-5 bg-left-bottom lg:bg-[length:80%_100%] bg-no-repeat min-h-screen w-full">
+        <div class="flex flex-wrap justify-between w-full ">
+          <section class="flex text-start sm:w-full lg:w-1/3 p-10 mt-[8vh] ">
+            <article>
+              <h1 class="text-5xl md:w-full text-wrap align-top text-orange-900  font-stretch-extra-expanded font-bold">Encontre o óculos perfeito para o seu estilo na <strong class="text-orange-300 italic serif font-[milonga] font-bold">You Glass!</strong> Óculos de sol e de grau com design moderno e autêntico</h1>
+              <p class="text-lg text-yellow-100">Navegue por nossa coleção e garanta sofisticação para todos os momentos. Óculos que completam o seu visual estão aqui!</p>
+            </article>
+          </section>
+          <aside class="w-full lg:md:w-1/3 lg:md:h-[50vh] mt-[8vh] bg-white/90 p-8 rounded shadow text-orange-950">
+            <h2 class="text-2xl font-bold mb-4">Receba os melhores descontos!</h2>
+            <form class="space-y-3" novalidate>
+              <label class="block text-sm">
+                Nome
+                <input id="nome" name="nome" type="text" required
+                  class="mt-1 block w-full p-2 border rounded focus:outline-none focus:ring-2 focus:ring-yellow-100"
+                  placeholder="Digite seu nome" />
+              </label>
 
-      <!-- Botões (Comparável ao Bootstrap) -->
-      <div class="mt-4 space-x-2">
-        <button class="bg-blue-500 text-white px-4 py-2 rounded">
-          Botão Primário
-        </button>
-        <button class="bg-gray-600 text-white px-4 py-2 rounded">
-          Botão Secundário
-        </button>
-      </div>
+              <label class="block text-sm">
+                Email
+                <input id="email" name="email" type="email" required
+                  class="mt-1 block w-full p-2 border rounded focus:outline-none focus:ring-2 focus:ring-yellow-100"
+                  placeholder="Digite seu email" />
+              </label>
 
-      <!-- Formulários e Inputs -->
-      <form class="mt-4 space-y-3">
-        <label class="block">Nome:</label>
-        <input
-          type="text"
-          class="w-full p-2 border rounded"
-          placeholder="Digite seu nome"
-        />
+              <label class="block text-sm">
+                Telefone
+                <input id="telefone" name="telefone" type="tel"
+                  class="mt-1 block w-full p-2 border rounded focus:outline-none focus:ring-2 focus:ring-yellow-100"
+                  placeholder="Digite seu telefone" />
+              </label>
 
-        <label class="block">Email:</label>
-        <input
-          type="email"
-          class="w-full p-2 border rounded"
-          placeholder="Digite seu email"
-        />
-
-        <button class="bg-green-500 text-white px-4 py-2 rounded mt-3">
-          Enviar
-        </button>
-      </form>
-
-      <!-- Modal (Não nativo no Tailwind, precisa de JS) -->
-      <button
-        id="openModal"
-        class="bg-yellow-500 text-white px-4 py-2 rounded mt-4"
-      >
-        Abrir Modal
-      </button>
-      <div
-        id="modal"
-        class="fixed inset-0 hidden bg-black bg-opacity-50 flex items-center justify-center"
-      >
-        <div class="bg-white p-5 rounded shadow-lg">
-          <h2 class="text-lg font-bold">Título do Modal</h2>
-          <p>Conteúdo do modal aqui.</p>
-          <button
-            id="closeModal"
-            class="mt-3 bg-red-500 text-white px-4 py-2 rounded"
-          >
-            Fechar
-          </button>
+              <button type="submit" class="w-full bg-yellow-600 hover:bg-yellow-700 text-white py-2 rounded">
+                Enviar
+              </button>
+            </form>
+          </aside>
         </div>
       </div>
-
-      <!-- Barra de Progresso (Não nativa no Tailwind, usa divs) -->
-      <div class="mt-4 w-full bg-gray-300 rounded h-4">
-        <div class="bg-blue-500 h-4 rounded" style="width: 50%"></div>
-      </div>
-
-      <!-- Carousel (Tailwind não possui um nativo, precisa de JS) -->
-      <div class="relative mt-4">
-        <div class="flex overflow-x-auto space-x-4">
-          <img src="img/slide1.jpeg" class="w-full h-48 object-cover" />
-          <img src="img/slide2.jpg" class="w-full h-48 object-cover" />
-          <img src="img/slide3.jpg" class="w-full h-48 object-cover" />
+      <section class="w-full bg-amber-800 shadow">
+        <div class="grid xl:grid-cols-4 md:grid-cols-2 sm:grid-cols-1 gap-8 p-5">
+          <h1 class="text-2xl font-bold col-span-full text-center text-white">Nossos Produtos</h1>
+          <div class="bg-white opacity-90 p-5 rounded shadow transition-transform duration-300 hover:scale-105">
+            <img src="img/oculos1.png" alt="Óculos 1" class="w-full h-auto mb-4 rounded transition-transform duration-300 hover:scale-105">
+            <h2 class="text-xl font-bold mb-2">Óculos de Sol</h2>
+            <p class="text-gray-600">Eleve seu estilo com o Óculos de Sol Oval Metal Dourado H. H. Lentes Marrom Degradê! Perfeito para qualquer ocasião, ele combina o clássico design oval com detalhes modernos.</p>
+          </div>
+          <div class="bg-white p-5 rounded shadow transition-transform duration-300 hover:scale-105">
+            <img src="img/oculos2.png" alt="Óculos 2" class="w-full h-auto mb-4 rounded transition-transform duration-300 hover:scale-105">
+            <h2 class="text-xl font-bold mb-2">Óculos de Grau</h2>
+            <p class="text-gray-600">Descubra a sofisticação com este óculos oval em metal escuro, ponte dupla e hastes com logotipo 'H H'. Perfeito para quem busca um visual moderno e autêntico em qualquer momento do dia.</p>
+          </div>
+          <div class="bg-white p-5 rounded shadow transition-transform duration-300 hover:scale-105">
+            <img src="img/oculos3.png" alt="Óculos 3" class="w-full h-auto mb-4 rounded transition-transform duration-300 hover:scale-105">
+            <h2 class="text-xl font-bold mb-2">Oculos de sol</h2>
+            <p class="text-gray-600">Complete seu look com este óculos de sol oval metálico e degrade roxo! Perfeito para adicionar sofisticação a qualquer momento, com ponte dupla e hastes de design exclusivo 'H H'.</p>
+          </div>
+          <div class="bg-white p-5 rounded shadow transition-transform duration-300 hover:scale-105">
+            <img src="img/oculos2.png" alt="Óculos 4" class="w-full h-auto mb-4 rounded transition-transform duration-300 hover:scale-105">
+            <h2 class="text-xl font-bold mb-2">Oculos de grau</h2>
+            <p class="text-gray-600">Descubra a sofisticação com este óculos oval em metal escuro, ponte dupla e hastes com logotipo 'H H'. Perfeito para quem busca um visual moderno e autêntico em qualquer momento do dia.</p>
+          </div>
         </div>
-      </div>
+      </section>
     </div>
+  </main>
 
-    <!-- Script para Modal (Tailwind não tem modais nativos) -->
-    <script>
-      document
-        .getElementById("openModal")
-        .addEventListener("click", function () {
-          document.getElementById("modal").classList.remove("hidden");
-        });
-      document
-        .getElementById("closeModal")
-        .addEventListener("click", function () {
-          document.getElementById("modal").classList.add("hidden");
-        });
-    </script>
-  </body>
+  <footer class="rounded-base shadow-xs border border-default ">
+    <div class=" w-full max-w-screen-xl mx-auto p-4 md:py-8">
+        <div class="sm:flex sm:items-center sm:justify-between sm:gap-2">
+            <div class="flex flex-col pl-5 items-start gap-4 mb-4 sm:mb-0">
+                <img src="img/logo-nova.svg" class="h-20 w-20" alt="Flowbite Logo" />
+                <p class="text-orange-950 text-sm text-body w-1/3">A sua loja de confiança para óculos que combinam moda, conforto e a melhor tecnologia óptica.</p>
+            </div>
+            <ul class="flex flex-wrap items-center mb-6 text-sm font-medium text-body text-orange-950 sm:mb-0">
+                <li class="flex flex-col items-start gap-2">
+                    <a href="#" class="me-4 md:me-6 font-bold ">Explorar</a>
+                    <a href="#" class="hover:underline me-4 md:me-6">Óculos de Sol</a>
+                    <a href="#" class="hover:underline me-4 md:me-6">Óculos de Grau</a>
+                    <a href="#" class="hover:underline me-4 md:me-6">Acessórios</a>
+                </li>
+                <li class="flex flex-col items-start gap-2">
+                  <a href="#" class="me-4 md:me-6 font-bold">Apoio ao Cliente</a>
+                  <a href="#" class="hover:underline me-4 md:me-6">Envio e Entrega</a>
+                  <a href="#" class="hover:underline me-4 md:me-6">Troca e Devolução</a>
+                  <a href="#" class="hover:underline me-4 md:me-6">Guia de Tamanhos</a>
+                </li>
+
+            </ul>
+        </div>
+        <hr class="my-6 border-default sm:mx-auto lg:my-8" />
+        <span class="block text-sm text-body sm:text-center text-orange-950">© 2026 You Glass.</span>
+    </div>
+  </footer>
+
+  <!-- Script para Modal (Tailwind não tem modais nativos) -->
+  <script>
+    document
+      .getElementById("openModal")
+      .addEventListener("click", function () {
+        document.getElementById("modal").classList.remove("hidden");
+      });
+    document
+      .getElementById("closeModal")
+      .addEventListener("click", function () {
+        document.getElementById("modal").classList.add("hidden");
+      });
+  </script>
+</body>
+
 </html>
